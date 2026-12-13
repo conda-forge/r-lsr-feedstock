@@ -3,7 +3,7 @@
 
 package:
   name: r-lsr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: af1c1cf38c20428f0ecada7f8976039266022180523a7569b88575a165f459b1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
